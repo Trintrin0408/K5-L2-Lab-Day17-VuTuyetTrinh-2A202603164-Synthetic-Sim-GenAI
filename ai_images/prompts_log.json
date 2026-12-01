@@ -1,0 +1,242 @@
+[
+  {
+    "file": "g1_01.png",
+    "prompt": "dashcam photo, Vietnamese residential street, child stepping out from behind a parked bus, realistic",
+    "negative": "cartoon, illustration, painting, deformed, distorted, extra limbs, blurry, text, watermark, aerial view, top-down",
+    "seed": 1000
+  },
+  {
+    "file": "g1_02.png",
+    "prompt": "dashcam photo, Vietnamese residential street, child stepping out from behind a parked bus, realistic",
+    "negative": "cartoon, illustration, painting, deformed, distorted, extra limbs, blurry, text, watermark, aerial view, top-down",
+    "seed": 1001
+  },
+  {
+    "file": "g1_03.png",
+    "prompt": "dashcam photo, Vietnamese residential street, child stepping out from behind a parked bus, realistic",
+    "negative": "cartoon, illustration, painting, deformed, distorted, extra limbs, blurry, text, watermark, aerial view, top-down",
+    "seed": 1002
+  },
+  {
+    "file": "g1_04.png",
+    "prompt": "dashcam photo, Vietnamese residential street, child stepping out from behind a parked bus, realistic",
+    "negative": "cartoon, illustration, painting, deformed, distorted, extra limbs, blurry, text, watermark, aerial view, top-down",
+    "seed": 1003
+  },
+  {
+    "file": "g1_05.png",
+    "prompt": "dashcam photo, Vietnamese residential street, child stepping out from behind a parked bus, realistic",
+    "negative": "cartoon, illustration, painting, deformed, distorted, extra limbs, blurry, text, watermark, aerial view, top-down",
+    "seed": 1004
+  },
+  {
+    "file": "g1_06.png",
+    "prompt": "dashcam photo, Vietnamese residential street, child stepping out from behind a parked bus, realistic",
+    "negative": "cartoon, illustration, painting, deformed, distorted, extra limbs, blurry, text, watermark, aerial view, top-down",
+    "seed": 1005
+  },
+  {
+    "file": "g1_07.png",
+    "prompt": "dashcam photo, Vietnamese residential street, child stepping out from behind a parked bus, realistic",
+    "negative": "cartoon, illustration, painting, deformed, distorted, extra limbs, blurry, text, watermark, aerial view, top-down",
+    "seed": 1006
+  },
+  {
+    "file": "g1_08.png",
+    "prompt": "dashcam photo, Vietnamese residential street, child stepping out from behind a parked bus, realistic",
+    "negative": "cartoon, illustration, painting, deformed, distorted, extra limbs, blurry, text, watermark, aerial view, top-down",
+    "seed": 1007
+  },
+  {
+    "file": "g2_01.png",
+    "prompt": "dashcam photo, Hanoi street at night, heavy rain, pedestrian crossing, wet road reflections, realistic",
+    "negative": "cartoon, illustration, painting, deformed, distorted, extra limbs, blurry, text, watermark, aerial view, top-down",
+    "seed": 1000
+  },
+  {
+    "file": "g2_02.png",
+    "prompt": "dashcam photo, Hanoi street at night, heavy rain, pedestrian crossing, wet road reflections, realistic",
+    "negative": "cartoon, illustration, painting, deformed, distorted, extra limbs, blurry, text, watermark, aerial view, top-down",
+    "seed": 1001
+  },
+  {
+    "file": "g2_03.png",
+    "prompt": "dashcam photo, Hanoi street at night, heavy rain, pedestrian crossing, wet road reflections, realistic",
+    "negative": "cartoon, illustration, painting, deformed, distorted, extra limbs, blurry, text, watermark, aerial view, top-down",
+    "seed": 1002
+  },
+  {
+    "file": "g2_04.png",
+    "prompt": "dashcam photo, Hanoi street at night, heavy rain, pedestrian crossing, wet road reflections, realistic",
+    "negative": "cartoon, illustration, painting, deformed, distorted, extra limbs, blurry, text, watermark, aerial view, top-down",
+    "seed": 1003
+  },
+  {
+    "file": "g2_05.png",
+    "prompt": "dashcam photo, Hanoi street at night, heavy rain, pedestrian crossing, wet road reflections, realistic",
+    "negative": "cartoon, illustration, painting, deformed, distorted, extra limbs, blurry, text, watermark, aerial view, top-down",
+    "seed": 1004
+  },
+  {
+    "file": "g2_06.png",
+    "prompt": "dashcam photo, Hanoi street at night, heavy rain, pedestrian crossing, wet road reflections, realistic",
+    "negative": "cartoon, illustration, painting, deformed, distorted, extra limbs, blurry, text, watermark, aerial view, top-down",
+    "seed": 1005
+  },
+  {
+    "file": "g2_07.png",
+    "prompt": "dashcam photo, Hanoi street at night, heavy rain, pedestrian crossing, wet road reflections, realistic",
+    "negative": "cartoon, illustration, painting, deformed, distorted, extra limbs, blurry, text, watermark, aerial view, top-down",
+    "seed": 1006
+  },
+  {
+    "file": "g2_08.png",
+    "prompt": "dashcam photo, Hanoi street at night, heavy rain, pedestrian crossing, wet road reflections, realistic",
+    "negative": "cartoon, illustration, painting, deformed, distorted, extra limbs, blurry, text, watermark, aerial view, top-down",
+    "seed": 1007
+  },
+  {
+    "file": "g3_01.png",
+    "prompt": "dashcam photo, narrow Vietnamese alley, parked cars, people walking, daytime, realistic",
+    "negative": "cartoon, illustration, painting, deformed, distorted, extra limbs, blurry, text, watermark, aerial view, top-down",
+    "seed": 1000
+  },
+  {
+    "file": "g3_02.png",
+    "prompt": "dashcam photo, narrow Vietnamese alley, parked cars, people walking, daytime, realistic",
+    "negative": "cartoon, illustration, painting, deformed, distorted, extra limbs, blurry, text, watermark, aerial view, top-down",
+    "seed": 1001
+  },
+  {
+    "file": "g3_03.png",
+    "prompt": "dashcam photo, narrow Vietnamese alley, parked cars, people walking, daytime, realistic",
+    "negative": "cartoon, illustration, painting, deformed, distorted, extra limbs, blurry, text, watermark, aerial view, top-down",
+    "seed": 1002
+  },
+  {
+    "file": "g3_04.png",
+    "prompt": "dashcam photo, narrow Vietnamese alley, parked cars, people walking, daytime, realistic",
+    "negative": "cartoon, illustration, painting, deformed, distorted, extra limbs, blurry, text, watermark, aerial view, top-down",
+    "seed": 1003
+  },
+  {
+    "file": "g3_05.png",
+    "prompt": "dashcam photo, narrow Vietnamese alley, parked cars, people walking, daytime, realistic",
+    "negative": "cartoon, illustration, painting, deformed, distorted, extra limbs, blurry, text, watermark, aerial view, top-down",
+    "seed": 1004
+  },
+  {
+    "file": "g3_06.png",
+    "prompt": "dashcam photo, narrow Vietnamese alley, parked cars, people walking, daytime, realistic",
+    "negative": "cartoon, illustration, painting, deformed, distorted, extra limbs, blurry, text, watermark, aerial view, top-down",
+    "seed": 1005
+  },
+  {
+    "file": "g3_07.png",
+    "prompt": "dashcam photo, narrow Vietnamese alley, parked cars, people walking, daytime, realistic",
+    "negative": "cartoon, illustration, painting, deformed, distorted, extra limbs, blurry, text, watermark, aerial view, top-down",
+    "seed": 1006
+  },
+  {
+    "file": "g3_08.png",
+    "prompt": "dashcam photo, narrow Vietnamese alley, parked cars, people walking, daytime, realistic",
+    "negative": "cartoon, illustration, painting, deformed, distorted, extra limbs, blurry, text, watermark, aerial view, top-down",
+    "seed": 1007
+  },
+  {
+    "file": "g4_01.png",
+    "prompt": "dashcam photo, Vietnamese road in dense fog, bus and cars ahead, person on roadside, realistic",
+    "negative": "cartoon, illustration, painting, deformed, distorted, extra limbs, blurry, text, watermark, aerial view, top-down",
+    "seed": 1000
+  },
+  {
+    "file": "g4_02.png",
+    "prompt": "dashcam photo, Vietnamese road in dense fog, bus and cars ahead, person on roadside, realistic",
+    "negative": "cartoon, illustration, painting, deformed, distorted, extra limbs, blurry, text, watermark, aerial view, top-down",
+    "seed": 1001
+  },
+  {
+    "file": "g4_03.png",
+    "prompt": "dashcam photo, Vietnamese road in dense fog, bus and cars ahead, person on roadside, realistic",
+    "negative": "cartoon, illustration, painting, deformed, distorted, extra limbs, blurry, text, watermark, aerial view, top-down",
+    "seed": 1002
+  },
+  {
+    "file": "g4_04.png",
+    "prompt": "dashcam photo, Vietnamese road in dense fog, bus and cars ahead, person on roadside, realistic",
+    "negative": "cartoon, illustration, painting, deformed, distorted, extra limbs, blurry, text, watermark, aerial view, top-down",
+    "seed": 1003
+  },
+  {
+    "file": "g4_05.png",
+    "prompt": "dashcam photo, Vietnamese road in dense fog, bus and cars ahead, person on roadside, realistic",
+    "negative": "cartoon, illustration, painting, deformed, distorted, extra limbs, blurry, text, watermark, aerial view, top-down",
+    "seed": 1004
+  },
+  {
+    "file": "g4_06.png",
+    "prompt": "dashcam photo, Vietnamese road in dense fog, bus and cars ahead, person on roadside, realistic",
+    "negative": "cartoon, illustration, painting, deformed, distorted, extra limbs, blurry, text, watermark, aerial view, top-down",
+    "seed": 1005
+  },
+  {
+    "file": "g4_07.png",
+    "prompt": "dashcam photo, Vietnamese road in dense fog, bus and cars ahead, person on roadside, realistic",
+    "negative": "cartoon, illustration, painting, deformed, distorted, extra limbs, blurry, text, watermark, aerial view, top-down",
+    "seed": 1006
+  },
+  {
+    "file": "g4_08.png",
+    "prompt": "dashcam photo, Vietnamese road in dense fog, bus and cars ahead, person on roadside, realistic",
+    "negative": "cartoon, illustration, painting, deformed, distorted, extra limbs, blurry, text, watermark, aerial view, top-down",
+    "seed": 1007
+  },
+  {
+    "file": "g5_01.png",
+    "prompt": "dashcam photo, crowded Vietnamese city street at rush hour, buses, cars, pedestrians, realistic",
+    "negative": "cartoon, illustration, painting, deformed, distorted, extra limbs, blurry, text, watermark, aerial view, top-down",
+    "seed": 1000
+  },
+  {
+    "file": "g5_02.png",
+    "prompt": "dashcam photo, crowded Vietnamese city street at rush hour, buses, cars, pedestrians, realistic",
+    "negative": "cartoon, illustration, painting, deformed, distorted, extra limbs, blurry, text, watermark, aerial view, top-down",
+    "seed": 1001
+  },
+  {
+    "file": "g5_03.png",
+    "prompt": "dashcam photo, crowded Vietnamese city street at rush hour, buses, cars, pedestrians, realistic",
+    "negative": "cartoon, illustration, painting, deformed, distorted, extra limbs, blurry, text, watermark, aerial view, top-down",
+    "seed": 1002
+  },
+  {
+    "file": "g5_04.png",
+    "prompt": "dashcam photo, crowded Vietnamese city street at rush hour, buses, cars, pedestrians, realistic",
+    "negative": "cartoon, illustration, painting, deformed, distorted, extra limbs, blurry, text, watermark, aerial view, top-down",
+    "seed": 1003
+  },
+  {
+    "file": "g5_05.png",
+    "prompt": "dashcam photo, crowded Vietnamese city street at rush hour, buses, cars, pedestrians, realistic",
+    "negative": "cartoon, illustration, painting, deformed, distorted, extra limbs, blurry, text, watermark, aerial view, top-down",
+    "seed": 1004
+  },
+  {
+    "file": "g5_06.png",
+    "prompt": "dashcam photo, crowded Vietnamese city street at rush hour, buses, cars, pedestrians, realistic",
+    "negative": "cartoon, illustration, painting, deformed, distorted, extra limbs, blurry, text, watermark, aerial view, top-down",
+    "seed": 1005
+  },
+  {
+    "file": "g5_07.png",
+    "prompt": "dashcam photo, crowded Vietnamese city street at rush hour, buses, cars, pedestrians, realistic",
+    "negative": "cartoon, illustration, painting, deformed, distorted, extra limbs, blurry, text, watermark, aerial view, top-down",
+    "seed": 1006
+  },
+  {
+    "file": "g5_08.png",
+    "prompt": "dashcam photo, crowded Vietnamese city street at rush hour, buses, cars, pedestrians, realistic",
+    "negative": "cartoon, illustration, painting, deformed, distorted, extra limbs, blurry, text, watermark, aerial view, top-down",
+    "seed": 1007
+  }
+]
